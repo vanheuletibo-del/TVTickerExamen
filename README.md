@@ -1,0 +1,2 @@
+# TVTickerExamen
+MijnTicker library
